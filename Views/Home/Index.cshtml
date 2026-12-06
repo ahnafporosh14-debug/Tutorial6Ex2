@@ -1,0 +1,11 @@
+@{
+    ViewBag.Title = "Home";
+}
+
+<h2>ICT272 Tutorial 5 - ASP.NET MVC Controller</h2>
+<p>This project demonstrates the SubjectController. Try these pages:</p>
+<ul>
+    <li>@Html.ActionLink("/Subject/Index", "Index", "Subject")</li>
+    <li>@Html.ActionLink("/Subject/subjects", "subjects", "Subject")</li>
+    <li>@Html.ActionLink("/Subject/Details?SubjectId=ICT272", "Details", "Subject", new { SubjectId = "ICT272" }, null)</li>
+</ul>

@@ -1,0 +1,7 @@
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; }
+.navbar { background: #222; padding: 14px 24px; }
+.navbar a, .navbar .brand { color: #ddd; margin-right: 20px; text-decoration: none; }
+.navbar .brand { color: #fff; font-size: 18px; }
+.navbar a:hover { color: #fff; }
+.container { max-width: 960px; margin: 0 auto; padding: 20px 24px; }
+footer { color: #777; }
