@@ -8,7 +8,7 @@ namespace Tutorial6Ex2.Controllers
         // GET: Subject
         public string Index()
         {
-            return "This page to show the subject homepage";
+            return "Welcome to the ICT272 subject homepage";
         }
 
         public string subjects()
